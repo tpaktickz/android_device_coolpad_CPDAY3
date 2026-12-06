@@ -24,7 +24,7 @@ m -j16 systemimage productimage
 ```
 
 The tree uses a prebuilt kernel (`prebuilt/Image.gz`, built from
-`tpaktickz/CPDAY3-MT6768-kernel-source`) and the stock dt_table
+`tpaktickz/android_kernel_coolpad_CPDAY3`) and the stock dt_table
 (`prebuilt/dtb/mt6768.dtb`). The stock vendor partition is kept; only
 `system` and `product` are flashed.
 

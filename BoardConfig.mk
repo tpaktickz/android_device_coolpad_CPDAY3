@@ -29,7 +29,7 @@ TARGET_NO_BOOTLOADER := true
 TARGET_OTA_ASSERT_DEVICE := CPDAY3,L71E
 
 # Kernel
-# Built out-of-tree from the CPDAY3-MT6768-kernel-source tree and installed
+# Built out-of-tree from the android_kernel_coolpad_CPDAY3 tree and installed
 # here as a prebuilt so the first bring-up does not depend on the LineageOS
 # GCC 4.9 prebuilts (the kernel is built with the host aarch64 toolchain).
 TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/prebuilt/Image.gz
