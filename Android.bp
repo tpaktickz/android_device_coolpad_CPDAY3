@@ -1,50 +1,7 @@
-//
-// Copyright (C) 2026 The LineageOS Project
-//
-// SPDX-License-Identifier: Apache-2.0
-//
 
-android_app_import {
-    name: "ImsServiceMtk",
-    apk: "prebuilt/ImsService.apk",
-    presigned: true,
-    privileged: true,
-    dex_preopt: {
-        enabled: true,
-    },
-}
-
-dex_import {
-    name: "mediatek-common",
-    jars: ["prebuilt/jars/mediatek-common.jar"],
-}
-
-dex_import {
-    name: "mediatek-framework",
-    jars: ["prebuilt/jars/mediatek-framework.jar"],
-}
-
-dex_import {
-    name: "mediatek-telephony-base",
-    jars: ["prebuilt/jars/mediatek-telephony-base.jar"],
-}
-
-dex_import {
-    name: "mediatek-telephony-common",
-    jars: ["prebuilt/jars/mediatek-telephony-common.jar"],
-}
-
-dex_import {
-    name: "mediatek-telecom-common",
-    jars: ["prebuilt/jars/mediatek-telecom-common.jar"],
-}
-
-dex_import {
-    name: "mediatek-ims-common",
-    jars: ["prebuilt/jars/mediatek-ims-common.jar"],
-}
-
-dex_import {
-    name: "mediatek-ims-base",
-    jars: ["prebuilt/jars/mediatek-ims-base.jar"],
+prebuilt_etc {
+    name: "30.0.cil",
+    src: "prebuilt/selinux/30.0.cil",
+    sub_dir: "selinux/mapping",
+    filename_from_src: true,
 }
