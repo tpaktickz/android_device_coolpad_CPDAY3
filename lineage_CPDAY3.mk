@@ -25,3 +25,7 @@ PRODUCT_GMS_CLIENTID_BASE := android-coolpad
 
 BUILD_FINGERPRINT := coolpad/CPDAY3/L71E:11/RP1A.200720.011/1759117380:user/release-keys
 
+
+# Recovery-as-boot devices keep the normal-boot ramdisk under
+# /first_stage_ramdisk; this installs init_first_stage and friends there.
+$(call inherit-product, $(SRC_TARGET_DIR)/product/generic_ramdisk.mk)
