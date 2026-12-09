@@ -7,13 +7,13 @@ Unofficial LineageOS 18.1 (Android 11) device tree for the Coolpad CPDAY3
 
 - Boots to LineageOS 18.1 (`sys.boot_completed=1`), SELinux currently permissive.
 - Working: display (540x1200 @ 240dpi), touch (stock DTBO), Wi-Fi, dual cameras,
-  sensors, audio playback, fingerprint HAL, USB/adb, MTP.
+  accelerometer, audio playback, USB/adb, MTP.
 - WIP: telephony voice / VoLTE (stock MTK `ImsService` is installed and binds,
   but the process still needs `libmtk_vt_wrapper` / `libvcodec_cap` and related
   vendor libraries), SELinux enforcing.
 - Recovery: the stock boot partition is used as recovery (TWRP). Do **not**
-  overwrite it with the LineageOS boot image. The stock boot image with TWRP
-  is backed up in `state/artifacts/` of the build workspace.
+  overwrite it with the LineageOS boot image. The ready-made TWRP-in-boot
+  images are kept in `state/images/boot/` of the build workspace.
 
 ## Building
 
@@ -24,9 +24,9 @@ m -j16 systemimage productimage
 ```
 
 The tree uses a prebuilt kernel (`prebuilt/Image.gz`, built from
-`tpaktickz/CPDAY3-MT6768-kernel-source`) and the stock dt_table
-(`prebuilt/dtb/mt6768.dtb`). The stock vendor partition is kept; only
-`system` and `product` are flashed.
+`tpaktickz/android_kernel_coolpad_CPDAY3`) and the stock dt_table
+(`prebuilt/dtb/mt6768.dtb`). The vendor partition is a rebuilt copy of the
+stock one (see Notes); `system`, `product` and `vendor` are flashed.
 
 ## Layout
 
